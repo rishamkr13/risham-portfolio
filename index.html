@@ -1,0 +1,708 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Risham Kumar - B.Tech Portfolio</title>
+    <script src="https://cdn.tailwindcss.com/3.4.16"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#3b82f6',
+                        secondary: '#64748b'
+                    },
+                    borderRadius: {
+                        'none': '0px',
+                        'sm': '4px',
+                        DEFAULT: '8px',
+                        'md': '12px',
+                        'lg': '16px',
+                        'xl': '20px',
+                        '2xl': '24px',
+                        '3xl': '32px',
+                        'full': '9999px',
+                        'button': '8px'
+                    }
+                }
+            }
+        }
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-white">
+    <header class="fixed top-0 left-0 w-full bg-white shadow-sm z-50">
+        <div class="container mx-auto px-4 py-4 flex justify-between items-center">
+            <a href="#" class="text-2xl font-['Pacifico'] text-primary">Risham</a>
+            <nav class="hidden md:flex space-x-8">
+                <a href="#home" class="nav-link text-gray-800 hover:text-primary transition-colors">Home</a>
+                <a href="#about" class="nav-link text-gray-800 hover:text-primary transition-colors">About</a>
+                <a href="#projects" class="nav-link text-gray-800 hover:text-primary transition-colors">Projects</a>
+                <a href="#skills" class="nav-link text-gray-800 hover:text-primary transition-colors">Skills</a>
+                <a href="#education" class="nav-link text-gray-800 hover:text-primary transition-colors">Education</a>
+                <a href="#contact" class="nav-link text-gray-800 hover:text-primary transition-colors">Contact</a>
+            </nav>
+            <button id="menuBtn" class="md:hidden w-10 h-10 flex items-center justify-center text-gray-800">
+                <i class="ri-menu-line ri-lg"></i>
+            </button>
+        </div>
+        <div id="mobileMenu" class="hidden md:hidden bg-white shadow-lg absolute w-full">
+            <div class="container mx-auto px-4 py-3 flex flex-col space-y-4">
+                <a href="#home" class="text-gray-800 hover:text-primary py-2 transition-colors">Home</a>
+                <a href="#about" class="text-gray-800 hover:text-primary py-2 transition-colors">About</a>
+                <a href="#projects" class="text-gray-800 hover:text-primary py-2 transition-colors">Projects</a>
+                <a href="#skills" class="text-gray-800 hover:text-primary py-2 transition-colors">Skills</a>
+                <a href="#education" class="text-gray-800 hover:text-primary py-2 transition-colors">Education</a>
+                <a href="#contact" class="text-gray-800 hover:text-primary py-2 transition-colors">Contact</a>
+            </div>
+        </div>
+    </header>
+    <section id="home" class="pt-24 pb-16 md:pt-32 md:pb-24" style="background-image: url('https://readdy.ai/api/search-image?query=abstract%20technology%20background%20with%20blue%20gradient%2C%20subtle%20tech%20pattern%2C%20modern%20and%20clean%20design%2C%20perfect%20for%20a%20tech%20portfolio%20background%2C%20minimalist%20style%20with%20geometric%20elements%2C%20light%20color%20palette&width=1920&height=1080&seq=1&orientation=landscape'); background-size: cover; background-position: center;">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col md:flex-row items-center">
+                <div class="md:w-1/2 text-center md:text-left mb-10 md:mb-0 opacity-0 animate-slideInLeft">
+                    <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 mb-4">Risham Kumar</h1>
+                    <p class="text-xl md:text-2xl text-gray-700 mb-8 opacity-0 animate-slideInLeft animate-delay-100">B.Tech Student | AI & NLP Enthusiast | Problem Solver</p>
+                    <div class="flex flex-col sm:flex-row gap-4 justify-center md:justify-start opacity-0 animate-slideInLeft animate-delay-200">
+                        <a href="#contact" class="bg-primary text-white px-6 py-3 rounded-button font-medium hover:bg-blue-600 transition-colors whitespace-nowrap">Get in Touch</a>
+                        <a href="#" class="bg-white text-primary px-6 py-3 rounded-button font-medium border border-primary hover:bg-gray-50 transition-colors whitespace-nowrap">Download Resume</a>
+                    </div>
+                </div>
+               <div class="md:w-1/2 flex justify-center md:justify-end">
+                <div class="relative w-64 h-64 md:w-80 md:h-80 rounded-full overflow-hidden border-4 border-white shadow-xl opacity-0 animate-zoomIn animate-delay-300">
+                        <img src="rishampic.jpg" alt="Risham Kumar profile picture" class="w-full h-full object-cover">
+
+                </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="about" class="py-16 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-16">About Me</h2>
+            <div class="flex flex-col md:flex-row items-center gap-12">
+                <div class="md:w-1/3">
+                    <div class="rounded-lg overflow-hidden shadow-lg">
+                        <img src="https://readdy.ai/api/search-image?query=young%20Indian%20male%20student%20in%20a%20university%20setting%2C%20working%20on%20laptop%20in%20a%20modern%20tech%20lab%2C%20focused%20expression%2C%20wearing%20casual%20smart%20clothes%2C%20surrounded%20by%20technology%2C%20side%20profile%2C%20professional%20quality&width=600&height=800&seq=3&orientation=portrait" alt="Risham Kumar working on laptop" class="w-full h-auto">
+                    </div>
+                </div>
+                <div class="md:w-2/3">
+                    <h3 class="text-2xl font-semibold mb-4">Who I Am</h3>
+                    <p class="text-gray-700 mb-6 leading-relaxed">I'm a final year B.Tech student at INSTITUTE OF ENGINEERING & MANAGEMENT KOLKATA, specializing in Computer Science and Engineering. My academic journey has been focused on developing innovative solutions to real-world problems through technology. With a strong foundation in software development and a passion for artificial intelligence, I aim to create impactful applications that enhance user experiences.</p>
+                    <p class="text-gray-700 mb-8 leading-relaxed">My mission is to leverage cutting-edge technologies to build scalable and efficient systems that address complex challenges. I believe in continuous learning and staying updated with the latest industry trends to deliver solutions that are both innovative and practical.</p>
+                    <div class="flex flex-wrap gap-4">
+                        <div class="flex items-center gap-2 bg-white px-4 py-2 rounded-lg shadow-sm">
+                            <div class="w-8 h-8 flex items-center justify-center text-primary">
+                                <i class="ri-code-s-slash-line ri-lg"></i>
+                            </div>
+                            <span class="text-gray-800">Full Stack Development</span>
+                        </div>
+                        <div class="flex items-center gap-2 bg-white px-4 py-2 rounded-lg shadow-sm">
+                            <div class="w-8 h-8 flex items-center justify-center text-primary">
+                                <i class="ri-brain-line ri-lg"></i>
+                            </div>
+                            <span class="text-gray-800">Machine Learning</span>
+                        </div>
+                        <div class="flex items-center gap-2 bg-white px-4 py-2 rounded-lg shadow-sm">
+                            <div class="w-8 h-8 flex items-center justify-center text-primary">
+                                <i class="ri-message-2-line ri-lg"></i>
+                            </div>
+                            <span class="text-gray-800">Natural Language Processing</span>
+                        </div>
+                        <div class="flex items-center gap-2 bg-white px-4 py-2 rounded-lg shadow-sm">
+                            <div class="w-8 h-8 flex items-center justify-center text-primary">
+                                <i class="ri-computer-line ri-lg"></i>
+                            </div>
+                            <span class="text-gray-800">Software Developer</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="projects" class="py-16">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-16">My Projects</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="project-card bg-white rounded-lg overflow-hidden shadow-lg transition-all duration-300 hover:shadow-xl hover-scale">
+                    <div class="relative overflow-hidden h-48">
+                        <img src="https://readdy.ai/api/search-image?query=smart%20healthcare%20monitoring%20system%20interface%2C%20medical%20dashboard%20with%20patient%20vitals%2C%20modern%20UI%20design%2C%20clean%20medical%20app%20interface%20with%20graphs%20and%20health%20metrics%2C%20professional%20medical%20software&width=600&height=400&seq=4&orientation=landscape" alt="Healthcare Monitoring System interface" class="w-full h-full object-cover transition-transform duration-300">
+                        <div class="project-overlay absolute inset-0 bg-black bg-opacity-70 flex items-center justify-center opacity-0 transition-opacity duration-300">
+                            <div class="flex gap-4">
+                                <a href="#" class="w-10 h-10 flex items-center justify-center bg-white rounded-full text-primary hover:bg-primary hover:text-white transition-colors">
+                                    <i class="ri-github-line"></i>
+                                </a>
+                                <a href="#" class="w-10 h-10 flex items-center justify-center bg-white rounded-full text-primary hover:bg-primary hover:text-white transition-colors">
+                                    <i class="ri-external-link-line"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-2">Healthcare Monitoring System</h3>
+                        <p class="text-gray-600 mb-4">A real-time patient monitoring system using IoT sensors and machine learning for early detection of health anomalies.</p>
+                        <div class="flex flex-wrap gap-2 mb-2">
+                            <span class="text-xs bg-blue-100 text-blue-800 px-2 py-1 rounded-full">Python</span>
+                            <span class="text-xs bg-green-100 text-green-800 px-2 py-1 rounded-full">TensorFlow</span>
+                            <span class="text-xs bg-purple-100 text-purple-800 px-2 py-1 rounded-full">IoT</span>
+                            <span class="text-xs bg-yellow-100 text-yellow-800 px-2 py-1 rounded-full">React</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card bg-white rounded-lg overflow-hidden shadow-lg transition-all duration-300 hover:shadow-xl hover-scale">
+                    <div class="relative overflow-hidden h-48">
+                        <img src="https://readdy.ai/api/search-image?query=smart%20city%20traffic%20management%20system%20interface%2C%20urban%20traffic%20control%20dashboard%20with%20maps%20and%20analytics%2C%20modern%20UI%20with%20traffic%20flow%20visualization%2C%20professional%20transportation%20management%20software&width=600&height=400&seq=5&orientation=landscape" alt="Smart Traffic Management interface" class="w-full h-full object-cover transition-transform duration-300">
+                        <div class="project-overlay absolute inset-0 bg-black bg-opacity-70 flex items-center justify-center opacity-0 transition-opacity duration-300">
+                            <div class="flex gap-4">
+                                <a href="#" class="w-10 h-10 flex items-center justify-center bg-white rounded-full text-primary hover:bg-primary hover:text-white transition-colors">
+                                    <i class="ri-github-line"></i>
+                                </a>
+                                <a href="#" class="w-10 h-10 flex items-center justify-center bg-white rounded-full text-primary hover:bg-primary hover:text-white transition-colors">
+                                    <i class="ri-external-link-line"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-2">Smart Traffic Management</h3>
+                        <p class="text-gray-600 mb-4">An AI-powered traffic management system that optimizes signal timings based on real-time traffic conditions.</p>
+                        <div class="flex flex-wrap gap-2 mb-2">
+                            <span class="text-xs bg-red-100 text-red-800 px-2 py-1 rounded-full">Java</span>
+                            <span class="text-xs bg-blue-100 text-blue-800 px-2 py-1 rounded-full">OpenCV</span>
+                            <span class="text-xs bg-green-100 text-green-800 px-2 py-1 rounded-full">TensorFlow</span>
+                            <span class="text-xs bg-gray-100 text-gray-800 px-2 py-1 rounded-full">MongoDB</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card bg-white rounded-lg overflow-hidden shadow-lg transition-all duration-300 hover:shadow-xl hover-scale">
+                    <div class="relative overflow-hidden h-48">
+                        <img src="https://readdy.ai/api/search-image?query=e-learning%20platform%20interface%2C%20online%20education%20dashboard%20with%20courses%20and%20learning%20analytics%2C%20modern%20educational%20app%20UI%20%2C%20professional%20e-learning%20software%20with%20video%20lessons%20and%20progress%20tracking&width=600&height=400&seq=6&orientation=landscape" alt="E-Learning Platform interface" class="w-full h-full object-cover transition-transform duration-300">
+                        <div class="project-overlay absolute inset-0 bg-black bg-opacity-70 flex items-center justify-center opacity-0 transition-opacity duration-300">
+                            <div class="flex gap-4">
+                                <a href="#" class="w-10 h-10 flex items-center justify-center bg-white rounded-full text-primary hover:bg-primary hover:text-white transition-colors">
+                                    <i class="ri-github-line"></i>
+                                </a>
+                                <a href="#" class="w-10 h-10 flex items-center justify-center bg-white rounded-full text-primary hover:bg-primary hover:text-white transition-colors">
+                                    <i class="ri-external-link-line"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-2">E-Learning Platform</h3>
+                        <p class="text-gray-600 mb-4">A comprehensive e-learning platform with personalized learning paths and real-time progress tracking.</p>
+                        <div class="flex flex-wrap gap-2 mb-2">
+                            <span class="text-xs bg-blue-100 text-blue-800 px-2 py-1 rounded-full">React</span>
+                            <span class="text-xs bg-green-100 text-green-800 px-2 py-1 rounded-full">Node.js</span>
+                            <span class="text-xs bg-yellow-100 text-yellow-800 px-2 py-1 rounded-full">MongoDB</span>
+                            <span class="text-xs bg-purple-100 text-purple-800 px-2 py-1 rounded-full">AWS</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card bg-white rounded-lg overflow-hidden shadow-lg transition-all duration-300 hover:shadow-xl hover-scale">
+                    <div class="relative overflow-hidden h-48">
+                        <img src="https://readdy.ai/api/search-image?query=blockchain-based%20supply%20chain%20management%20interface%2C%20logistics%20tracking%20dashboard%20with%20blockchain%20verification%2C%20modern%20supply%20chain%20app%20UI%2C%20professional%20logistics%20software%20with%20transaction%20history&width=600&height=400&seq=7&orientation=landscape" alt="Blockchain Supply Chain interface" class="w-full h-full object-cover transition-transform duration-300">
+                        <div class="project-overlay absolute inset-0 bg-black bg-opacity-70 flex items-center justify-center opacity-0 transition-opacity duration-300">
+                            <div class="flex gap-4">
+                                <a href="#" class="w-10 h-10 flex items-center justify-center bg-white rounded-full text-primary hover:bg-primary hover:text-white transition-colors">
+                                    <i class="ri-github-line"></i>
+                                </a>
+                                <a href="#" class="w-10 h-10 flex items-center justify-center bg-white rounded-full text-primary hover:bg-primary hover:text-white transition-colors">
+                                    <i class="ri-external-link-line"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-2">Blockchain Supply Chain</h3>
+                        <p class="text-gray-600 mb-4">A blockchain-based supply chain management system for enhanced transparency and traceability.</p>
+                        <div class="flex flex-wrap gap-2 mb-2">
+                            <span class="text-xs bg-blue-100 text-blue-800 px-2 py-1 rounded-full">Solidity</span>
+                            <span class="text-xs bg-yellow-100 text-yellow-800 px-2 py-1 rounded-full">Ethereum</span>
+                            <span class="text-xs bg-green-100 text-green-800 px-2 py-1 rounded-full">Web3.js</span>
+                            <span class="text-xs bg-red-100 text-red-800 px-2 py-1 rounded-full">React</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card bg-white rounded-lg overflow-hidden shadow-lg transition-all duration-300 hover:shadow-xl hover-scale">
+                    <div class="relative overflow-hidden h-48">
+                        <img src="https://readdy.ai/api/search-image?query=natural%20language%20processing%20chatbot%20interface%2C%20AI%20assistant%20dashboard%20with%20conversation%20flow%2C%20modern%20chatbot%20UI%20design%2C%20professional%20conversational%20AI%20software%20with%20sentiment%20analysis&width=600&height=400&seq=8&orientation=landscape" alt="NLP Chatbot interface" class="w-full h-full object-cover transition-transform duration-300">
+                        <div class="project-overlay absolute inset-0 bg-black bg-opacity-70 flex items-center justify-center opacity-0 transition-opacity duration-300">
+                            <div class="flex gap-4">
+                                <a href="#" class="w-10 h-10 flex items-center justify-center bg-white rounded-full text-primary hover:bg-primary hover:text-white transition-colors">
+                                    <i class="ri-github-line"></i>
+                                </a>
+                                <a href="#" class="w-10 h-10 flex items-center justify-center bg-white rounded-full text-primary hover:bg-primary hover:text-white transition-colors">
+                                    <i class="ri-external-link-line"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-2">NLP Chatbot Assistant</h3>
+                        <p class="text-gray-600 mb-4">An intelligent chatbot using natural language processing to provide personalized assistance to users.</p>
+                        <div class="flex flex-wrap gap-2 mb-2">
+                            <span class="text-xs bg-blue-100 text-blue-800 px-2 py-1 rounded-full">Python</span>
+                            <span class="text-xs bg-purple-100 text-purple-800 px-2 py-1 rounded-full">NLTK</span>
+                            <span class="text-xs bg-green-100 text-green-800 px-2 py-1 rounded-full">Flask</span>
+                            <span class="text-xs bg-yellow-100 text-yellow-800 px-2 py-1 rounded-full">React</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card bg-white rounded-lg overflow-hidden shadow-lg transition-all duration-300 hover:shadow-xl hover-scale">
+                    <div class="relative overflow-hidden h-48">
+                        <img src="https://readdy.ai/api/search-image?query=augmented%20reality%20navigation%20app%20interface%2C%20AR%20wayfinding%20system%20with%20real-time%20directions%2C%20modern%20navigation%20UI%20with%20location%20markers%2C%20professional%20AR%20software%20with%20map%20integration&width=600&height=400&seq=9&orientation=landscape" alt="AR Navigation interface" class="w-full h-full object-cover transition-transform duration-300">
+                        <div class="project-overlay absolute inset-0 bg-black bg-opacity-70 flex items-center justify-center opacity-0 transition-opacity duration-300">
+                            <div class="flex gap-4">
+                                <a href="#" class="w-10 h-10 flex items-center justify-center bg-white rounded-full text-primary hover:bg-primary hover:text-white transition-colors">
+                                    <i class="ri-github-line"></i>
+                                </a>
+                                <a href="#" class="w-10 h-10 flex items-center justify-center bg-white rounded-full text-primary hover:bg-primary hover:text-white transition-colors">
+                                    <i class="ri-external-link-line"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-2">AR Navigation System</h3>
+                        <p class="text-gray-600 mb-4">An augmented reality navigation system for indoor environments with real-time directions and POI information.</p>
+                        <div class="flex flex-wrap gap-2 mb-2">
+                            <span class="text-xs bg-blue-100 text-blue-800 px-2 py-1 rounded-full">Unity</span>
+                            <span class="text-xs bg-green-100 text-green-800 px-2 py-1 rounded-full">ARCore</span>
+                            <span class="text-xs bg-red-100 text-red-800 px-2 py-1 rounded-full">C#</span>
+                            <span class="text-xs bg-purple-100 text-purple-800 px-2 py-1 rounded-full">Firebase</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center mt-12">
+                <a href="#" class="inline-flex items-center gap-2 text-primary hover:text-blue-700 transition-colors">
+                    <span>View All Projects</span>
+                    <i class="ri-arrow-right-line"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+    <section id="skills" class="py-16 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-16">Skills & Expertise</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-white rounded-lg shadow-lg p-6">
+                    <div class="flex items-center gap-3 mb-6">
+                        <div class="w-10 h-10 flex items-center justify-center bg-blue-100 text-primary rounded-lg hover-rotate">
+                            <i class="ri-code-s-slash-line ri-lg"></i>
+                        </div>
+                        <h3 class="text-xl font-semibold">Programming Languages</h3>
+                    </div>
+                    <div class="space-y-6">
+                        <div>
+                            <div class="flex justify-between mb-2">
+                                <span class="text-gray-700">Python</span>
+                                <span class="text-gray-500">95%</span>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 95%"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between mb-2">
+                                <span class="text-gray-700">Java</span>
+                                <span class="text-gray-500">85%</span>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 85%"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between mb-2">
+                                <span class="text-gray-700">JavaScript</span>
+                                <span class="text-gray-500">90%</span>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 90%"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between mb-2">
+                                <span class="text-gray-700">C/C++</span>
+                                <span class="text-gray-500">80%</span>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 80%"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between mb-2">
+                                <span class="text-gray-700">SQL</span>
+                                <span class="text-gray-500">85%</span>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 85%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-white rounded-lg shadow-lg p-6">
+                    <div class="flex items-center gap-3 mb-6">
+                        <div class="w-10 h-10 flex items-center justify-center bg-blue-100 text-primary rounded-lg">
+                            <i class="ri-tools-line ri-lg"></i>
+                        </div>
+                        <h3 class="text-xl font-semibold">Tools and Technologies</h3>
+                    </div>
+                    <div class="space-y-6">
+                        <div>
+                            <div class="flex justify-between mb-2">
+                                <span class="text-gray-700">Deep Learning</span>
+                                <span class="text-gray-500">90%</span>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 90%"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between mb-2">
+                                <span class="text-gray-700">Gen AI</span>
+                                <span class="text-gray-500">85%</span>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 85%"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between mb-2">
+                                <span class="text-gray-700">TensorFlow</span>
+                                <span class="text-gray-500">80%</span>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 80%"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between mb-2">
+                                <span class="text-gray-700">NLP</span>
+                                <span class="text-gray-500">90%</span>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 90%"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between mb-2">
+                                <span class="text-gray-700">Machine Translation</span>
+                                <span class="text-gray-500">85%</span>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 85%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-white rounded-lg shadow-lg p-6">
+                    <div class="flex items-center gap-3 mb-6">
+                        <div class="w-10 h-10 flex items-center justify-center bg-blue-100 text-primary rounded-lg">
+                            <i class="ri-user-heart-line ri-lg"></i>
+                        </div>
+                        <h3 class="text-xl font-semibold">Soft Skills</h3>
+                    </div>
+                    <div class="space-y-6">
+                        <div>
+                            <div class="flex justify-between mb-2">
+                                <span class="text-gray-700">Problem Solving</span>
+                                <span class="text-gray-500">95%</span>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 95%"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between mb-2">
+                                <span class="text-gray-700">Team Collaboration</span>
+                                <span class="text-gray-500">90%</span>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 90%"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between mb-2">
+                                <span class="text-gray-700">Communication</span>
+                                <span class="text-gray-500">85%</span>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 85%"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between mb-2">
+                                <span class="text-gray-700">Time Management</span>
+                                <span class="text-gray-500">80%</span>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 80%"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between mb-2">
+                                <span class="text-gray-700">Leadership</span>
+                                <span class="text-gray-500">85%</span>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 85%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="education" class="py-16">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-16">Education & Certifications</h2>
+            <div class="flex flex-col md:flex-row gap-12">
+                <div class="md:w-2/3">
+                    <h3 class="text-2xl font-semibold mb-8">Academic Journey</h3>
+                    <div class="relative pl-12">
+                        <div class="timeline-item relative pb-12">
+                            <div class="bg-white rounded-lg shadow-lg p-6">
+                                <div class="flex justify-between items-start mb-4">
+                                    <h4 class="text-xl font-semibold">B.Tech in Computer Science & Engineering</h4>
+                                    <span class="text-sm bg-primary text-white px-3 py-1 rounded-full">2023 - 2027</span>
+                                </div>
+                                <h5 class="text-lg text-gray-700 mb-2">Institute of Engineering & Management, Kolkata</h5>
+                                <p class="text-gray-600 mb-4">Currently pursuing a Bachelor's degree in Computer Science & Engineering with a focus on Artificial Intelligence and Machine Learning.</p>
+                                <h6 class="font-semibold mb-2">Key Coursework:</h6>
+                                <ul class="list-disc list-inside text-gray-600 space-y-1 mb-4">
+                                    <li>Data Structures and Algorithms</li>
+                                    <li>Machine Learning and AI</li>
+                                    <li>Database Management Systems</li>
+                                    <li>Computer Networks</li>
+                                    <li>Cyber Security</li>
+                                </ul>
+                                <h6 class="font-semibold mb-2">Academic Achievements:</h6>
+                                <ul class="list-disc list-inside text-gray-600 space-y-1">
+                                    <li>Dean's List for Academic Excellence (2022, 2023)</li>
+                                    <li>Winner, National Coding Championship 2023</li>
+                                    <li>Research Assistant, AI Lab (2022-Present)</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="timeline-item relative pb-12">
+                            <div class="bg-white rounded-lg shadow-lg p-6">
+                                <div class="flex justify-between items-start mb-4">
+                                    <h4 class="text-xl font-semibold">Higher Secondary Education (12th)</h4>
+                                    <span class="text-sm bg-gray-200 text-gray-800 px-3 py-1 rounded-full">2020 - 2022</span>
+                                </div>
+                                <h5 class="text-lg text-gray-700 mb-2">Bal Vidya Niketan</h5>
+                                <p class="text-gray-600 mb-4">Completed Higher Secondary Education with 89.8% .</p>
+                                <h6 class="font-semibold mb-2">Achievements:</h6>
+                                <ul class="list-disc list-inside text-gray-600 space-y-1">
+                                    <li>School Topper in Computer Science</li>
+                                    
+                                    <li>President, School Computer Club</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="timeline-item relative">
+                            <div class="bg-white rounded-lg shadow-lg p-6">
+                                <div class="flex justify-between items-start mb-4">
+                                    <h4 class="text-xl font-semibold">Secondary Education (10th)</h4>
+                                    <span class="text-sm bg-gray-200 text-gray-800 px-3 py-1 rounded-full">2020</span>
+                                </div>
+                                <h5 class="text-lg text-gray-700 mb-2">Bal Vidya Niketan</h5>
+                                <p class="text-gray-600 mb-4">Completed Secondary Education with 92.3% .</p>
+                                <h6 class="font-semibold mb-2">Achievements:</h6>
+                                <ul class="list-disc list-inside text-gray-600 space-y-1">
+                                    <li>Mathematics Olympiad - State Level Finalist</li>
+                                    <li>Best Student Award for Academic Excellence</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="md:w-1/3">
+                    <h3 class="text-2xl font-semibold mb-8">Certifications</h3>
+                    <div class="space-y-6">
+                        <div class="bg-white rounded-lg shadow-lg p-6">
+                            <div class="flex items-center gap-3 mb-3">
+                                <div class="w-10 h-10 flex items-center justify-center bg-blue-100 text-primary rounded-lg">
+                                    <i class="ri-award-line ri-lg"></i>
+                                </div>
+                                <h4 class="text-lg font-semibold">Machine Learning Specialization</h4>
+                            </div>
+                            <p class="text-gray-600 mb-2">Stanford University & Coursera</p>
+                            <p class="text-sm text-gray-500">Completed: March 2023</p>
+                        </div>
+                        <div class="bg-white rounded-lg shadow-lg p-6">
+                            <div class="flex items-center gap-3 mb-3">
+                                <div class="w-10 h-10 flex items-center justify-center bg-blue-100 text-primary rounded-lg">
+                                    <i class="ri-award-line ri-lg"></i>
+                                </div>
+                                <h4 class="text-lg font-semibold">AWS Certified Solutions Architect</h4>
+                            </div>
+                            <p class="text-gray-600 mb-2">Amazon Web Services</p>
+                            <p class="text-sm text-gray-500">Completed: August 2023</p>
+                        </div>
+                        <div class="bg-white rounded-lg shadow-lg p-6">
+                            <div class="flex items-center gap-3 mb-3">
+                                <div class="w-10 h-10 flex items-center justify-center bg-blue-100 text-primary rounded-lg">
+                                    <i class="ri-award-line ri-lg"></i>
+                                </div>
+                                <h4 class="text-lg font-semibold">Full Stack Web Development</h4>
+                            </div>
+                            <p class="text-gray-600 mb-2">Meta (Facebook)</p>
+                            <p class="text-sm text-gray-500">Completed: December 2022</p>
+                        </div>
+                        <div class="bg-white rounded-lg shadow-lg p-6">
+                            <div class="flex items-center gap-3 mb-3">
+                                <div class="w-10 h-10 flex items-center justify-center bg-blue-100 text-primary rounded-lg">
+                                    <i class="ri-award-line ri-lg"></i>
+                                </div>
+                                <h4 class="text-lg font-semibold">TensorFlow Developer Certificate</h4>
+                            </div>
+                            <p class="text-gray-600 mb-2">Google</p>
+                            <p class="text-sm text-gray-500">Completed: May 2023</p>
+                        </div>
+                        <div class="bg-white rounded-lg shadow-lg p-6">
+                            <div class="flex items-center gap-3 mb-3">
+                                <div class="w-10 h-10 flex items-center justify-center bg-blue-100 text-primary rounded-lg">
+                                    <i class="ri-award-line ri-lg"></i>
+                                </div>
+                                <h4 class="text-lg font-semibold">Blockchain Fundamentals</h4>
+                            </div>
+                            <p class="text-gray-600 mb-2">UC Berkeley</p>
+                            <p class="text-sm text-gray-500">Completed: February 2023</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="contact" class="py-16 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-16">Get In Touch</h2>
+            <div class="flex flex-col md:flex-row gap-12">
+                <div class="md:w-1/2">
+                    <form id="contactForm" class="space-y-6">
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                            <div>
+                                <label for="name" class="block text-gray-700 mb-2">Name</label>
+                                <input type="text" id="name" class="w-full px-4 py-3 border border-gray-300 rounded focus:border-primary bg-white" placeholder="Your Name">
+                            </div>
+                            <div>
+                                <label for="email" class="block text-gray-700 mb-2">Email</label>
+                                <input type="email" id="email" class="w-full px-4 py-3 border border-gray-300 rounded focus:border-primary bg-white" placeholder="Your Email">
+                            </div>
+                        </div>
+                        <div>
+                            <label for="subject" class="block text-gray-700 mb-2">Subject</label>
+                            <input type="text" id="subject" class="w-full px-4 py-3 border border-gray-300 rounded focus:border-primary bg-white" placeholder="Subject">
+                        </div>
+                        <div>
+                            <label for="message" class="block text-gray-700 mb-2">Message</label>
+                            <textarea id="message" rows="5" class="w-full px-4 py-3 border border-gray-300 rounded focus:border-primary bg-white" placeholder="Your Message"></textarea>
+                        </div>
+                        <button type="submit" class="bg-primary text-white px-6 py-3 rounded-button font-medium hover:bg-blue-600 transition-colors whitespace-nowrap">Send Message</button>
+                    </form>
+                </div>
+                <div class="md:w-1/2">
+                    <div class="bg-white rounded-lg shadow-lg p-8 h-full">
+                        <h3 class="text-2xl font-semibold mb-6">Contact Information</h3>
+                        <div class="space-y-6">
+                            <div class="flex items-start gap-4">
+                                <div class="w-10 h-10 flex items-center justify-center bg-blue-100 text-primary rounded-lg mt-1">
+                                    <i class="ri-map-pin-line ri-lg"></i>
+                                </div>
+                                <div>
+                                    <h4 class="text-lg font-medium mb-1">Location</h4>
+                                    <p class="text-gray-600">Institute of Engineering & Management, Kolkata, India</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start gap-4">
+                                <div class="w-10 h-10 flex items-center justify-center bg-blue-100 text-primary rounded-lg mt-1">
+                                    <i class="ri-mail-line ri-lg"></i>
+                                </div>
+                                <div>
+                                    <h4 class="text-lg font-medium mb-1">Email</h4>
+                                    <p class="text-gray-600">rishamiem.18@gmail.com</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start gap-4">
+                                <div class="w-10 h-10 flex items-center justify-center bg-blue-100 text-primary rounded-lg mt-1">
+                                    <i class="ri-phone-line ri-lg"></i>
+                                </div>
+                                <div>
+                                    <h4 class="text-lg font-medium mb-1">Phone</h4>
+                                    <p class="text-gray-600">+91 82986 89262</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="mt-8">
+                            <h4 class="text-lg font-medium mb-4">Connect With Me</h4>
+                            <div class="flex gap-4">
+                                <a href="https://www.linkedin.com/in/risham-kumar-69b8b4280/" target="_blank" rel="noopener noreferrer" class="w-10 h-10 flex items-center justify-center bg-gray-100 text-gray-700 rounded-full hover:bg-primary hover:text-white transition-colors" aria-label="LinkedIn profile">
+                                    <i class="ri-linkedin-fill"></i>
+                                </a>
+                                <a href="https://github.com/rishu918" target="_blank" rel="noopener noreferrer" class="w-10 h-10 flex items-center justify-center bg-gray-100 text-gray-700 rounded-full hover:bg-primary hover:text-white transition-colors" aria-label="GitHub profile">
+                                    <i class="ri-github-fill"></i>
+                                </a>
+                                <a href="https://twitter.com/rixhu_17" target="_blank" rel="noopener noreferrer" class="w-10 h-10 flex items-center justify-center bg-gray-100 text-gray-700 rounded-full hover:bg-primary hover:text-white transition-colors" aria-label="Twitter profile">
+                                    <i class="ri-twitter-fill"></i>
+                                </a>
+                                <a href="https://www.instagram.com/rishamx18/" target="_blank" rel="noopener noreferrer" class="w-10 h-10 flex items-center justify-center bg-gray-100 text-gray-700 rounded-full hover:bg-primary hover:text-white transition-colors" aria-label="Instagram profile">
+                                    <i class="ri-instagram-fill"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <div class="mb-6 md:mb-0">
+                    <a href="#" class="text-2xl font-['Pacifico'] text-white">Risham</a>
+                    <p class="mt-2 text-gray-400">CSE Student & AI Enthusiast</p>
+                </div>
+                <div class="flex flex-wrap justify-center gap-6 mb-6 md:mb-0">
+                    <a href="#home" class="text-gray-400 hover:text-white transition-colors">Home</a>
+                    <a href="#about" class="text-gray-400 hover:text-white transition-colors">About</a>
+                    <a href="#projects" class="text-gray-400 hover:text-white transition-colors">Projects</a>
+                    <a href="#skills" class="text-gray-400 hover:text-white transition-colors">Skills</a>
+                    <a href="#education" class="text-gray-400 hover:text-white transition-colors">Education</a>
+                    <a href="#contact" class="text-gray-400 hover:text-white transition-colors">Contact</a>
+                </div>
+                <div class="flex gap-4">
+                    <a href="https://www.linkedin.com/in/risham-kumar-69b8b4280/" target="_blank" rel="noopener noreferrer" class="w-10 h-10 flex items-center justify-center bg-gray-800 text-gray-400 rounded-full hover:bg-primary hover:text-white transition-colors" aria-label="LinkedIn profile">
+                        <i class="ri-linkedin-fill"></i>
+                    </a>
+                    <a href="https://github.com/rishu918" target="_blank" rel="noopener noreferrer" class="w-10 h-10 flex items-center justify-center bg-gray-800 text-gray-400 rounded-full hover:bg-primary hover:text-white transition-colors" aria-label="GitHub profile">
+                        <i class="ri-github-fill"></i>
+                    </a>
+                    <a href="https://twitter.com/rixhu_17" target="_blank" rel="noopener noreferrer" class="w-10 h-10 flex items-center justify-center bg-gray-800 text-gray-400 rounded-full hover:bg-primary hover:text-white transition-colors" aria-label="Twitter profile">
+                        <i class="ri-twitter-fill"></i>
+                    </a>
+                    <a href="https://www.instagram.com/rishamx18/" target="_blank" rel="noopener noreferrer" class="w-10 h-10 flex items-center justify-center bg-gray-800 text-gray-400 rounded-full hover:bg-primary hover:text-white transition-colors" aria-label="Instagram profile">
+                        <i class="ri-instagram-fill"></i>
+                    </a>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 mt-8 pt-8 flex flex-col md:flex-row justify-between items-center">
+                <p class="text-gray-400">© 2025 Risham Kumar. All rights reserved.</p>
+                <p class="text-gray-400 mt-4 md:mt-0">Last updated: June 16, 2025</p>
+            </div>
+        </div>
+    </footer>
+    <button id="backToTop" class="fixed bottom-6 right-6 w-12 h-12 bg-primary text-white rounded-full shadow-lg flex items-center justify-center opacity-0 invisible transition-all duration-300 animate-bounce">
+        <i class="ri-arrow-up-line ri-lg"></i>
+    </button>
+    <script src="script.js"></script>
+</body>
+</html>
